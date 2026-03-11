@@ -1,0 +1,121 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('https://t3.ftcdn.net/jpg/19/19/41/12/240_F_1919411234_q0nDFPB84jBqKqpcEZI8rmTu0N24CX2K.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+h1 {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 40px;
+    margin-left: 80px;
+}
+
+.container1 {
+    border-radius: 10px;
+    background-color: white;
+    margin-left: 40%;
+    width: 25%;
+    height: 520px;
+}
+
+.log {
+    font-weight: 1000;
+    font-size: 12px;
+    margin-left: 30px;
+    color: rgb(59, 59, 255);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.log-head {
+
+    margin-left: 30px;
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.log-subhead {
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 15px;
+    color: gray;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.type {
+    width: 83%;
+    margin-left: 30px;
+    height: 50px;
+    padding-left: 10px;
+    font-size: 15px;
+}
+
+.for {
+    margin-top: 5px;
+    font-weight: 1000;
+    font-size: 12px;
+    margin-left: 30px;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.for:hover {
+    color: blue;
+}
+
+.login {
+    margin-left: 30px;
+    border-radius: 10px;
+    width: 83%;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+}
+
+.login:hover {
+    background-color: rgb(1, 1, 219);
+}
+
+.reg {
+    margin-left: 30px;
+    border-radius: 10px;
+    width: 83%;
+    height: 50px;
+    background-color: white;
+    color: rgb(59, 59, 255);
+    font-size: 15px;
+    border: solid rgb(59, 59, 255);
+}
+
+.reg:hover {
+    background-color: lightgrey;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    color: white;
+    font-size: 20px;
+    gap: 40px;
+    margin: 40px;
+    margin-left: 80px;
+}
+
+li:hover {
+    color: darkgray;
+}

@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+body {
+    background: url('https://t3.ftcdn.net/jpg/03/59/69/30/360_F_359693062_lRMopnHc18tPC8e1xg7QCRMyvjWusjIT.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+    background: #0b2a44;
+    padding: 0 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    color: white;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* NAV MENU */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    padding: 5px 0;
+    display: inline-block;
+}
+
+/* Hover underline animation */
+
+.nav-link::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: lightblue;
+    display: block;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* DROPDOWN */
+
+.dropdown {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: white;
+    color: black;
+    min-width: 180px;
+    border-radius: 6px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    display: none;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+.dropdown a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.dropdown a:hover {
+    background: #f3f3f3;
+}
+
+.nav-item:hover .dropdown {
+    display: flex;
+}
+
+/* BADGE */
+
+.badge {
+    background: #1e7cff;
+    padding: 2px 6px;
+    font-size: 10px;
+    border-radius: 8px;
+    margin-left: 6px;
+}
+
+/* BUTTON */
+
+.price-btn {
+    background: #9bd000;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Document Container */
+.document-wrapper {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 80px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    min-height: 1200px;
+}
+
+.document-header {
+    border-bottom: 2px solid var(--navy);
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+}
+
+.document-header h1 {
+    color: var(--navy);
+    margin: 0;
+    font-size: 28px;
+}
+
+.document-header p {
+    color: var(--blue);
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* The Blurred Section */
+.blurred-content {
+    transition: 0.3s;
+}
+
+h2 {
+    color: var(--navy);
+    border-left: 4px solid var(--blue);
+    padding-left: 15px;
+    margin-top: 40px;
+}
+
+p {
+    line-height: 1.8;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Floating Purchase Card - Matches Price Page Style */
+.purchase-lock-overlay {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    background: white;
+    border: 2px solid var(--blue);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+
+
+.btn-premium {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 50%;
+    transition: 0.3s;
+}
+
+.btn-premium:hover {
+    background: #82af00;
+    transform: translateY(-2px);
+}
+
+.watermark {
+    position: absolute;
+    top: 400px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-30deg);
+    font-size: 120px;
+    color: rgba(0, 0, 0, 0.03);
+    font-weight: bold;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b2a44;
+    color: white;
+    padding: 60px 80px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #516b85;
+    font-size: 15px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.footer-col a:hover {
+    color: #0b2a44;
+}
+
+/* SOCIAL */
+
+.footer-social {
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 20px;
+    color: #5a6b7c;
+}
+
+.footer-social a {
+    text-decoration: none;
+    color: #5a6b7c;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #0b2a44;
+}
+
+#a1 {
+    text-decoration: none;
+    color: white;
+}
